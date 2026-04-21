@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kasir Bakso</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Kasir Toko Bakso</h1>
+
+  <select id="menu">
+    <option value="15000">Bakso Biasa - 15.000</option>
+    <option value="20000">Bakso Urat - 20.000</option>
+    <option value="25000">Bakso Jumbo - 25.000</option>
+    <option value="10000">Es Teh - 10.000</option>
+    <option value="12000">Es Jeruk - 12.000</option>
+  </select>
+
+  <input type="number" id="jumlah" placeholder="Jumlah" min="1">
+  <button onclick="tambahItem()">Tambah</button>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Menu</th>
+        <th>Harga</th>
+        <th>Jumlah</th>
+        <th>Total</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+    <tbody id="keranjang"></tbody>
+  </table>
+
+  <div class="total">
+    Total: Rp <span id="total">0</span>
+  </div>
+
+  <div>
+    <input type="number" id="bayar" placeholder="Uang Bayar">
+    <button onclick="hitungKembalian()">Hitung Kembalian</button>
+  </div>
+
+  <div class="result">
+    Kembalian: Rp <span id="kembalian">0</span>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
